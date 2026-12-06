@@ -4,7 +4,7 @@
   "description": "Showcase Terser usage with examples",
   "main": "index.js",
   "dependencies": {
-    "terser": "^5.37.0"
+    "terser": "^5.51.3"
   },
   "scripts": {
     "minify": "node minify.js"
